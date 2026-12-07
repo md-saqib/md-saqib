@@ -71,11 +71,11 @@ Outside the editor I write about web development, mobile apps, developer product
 
 ## ✦ Latest writing
 
-<!-- BLOG-POST-LIST:START -->- [Managing Node Versions Without Breaking Your Shell](https://mdsaqib.is-a.dev/blogs/managing-node-versions-without-breaking-shell/) <sub>· Dec 4, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Running Detox Tests in CI Without Flakes](https://mdsaqib.is-a.dev/blogs/running-detox-tests-ci-flakes/) <sub>· Dec 7, 2026</sub>
+- [Managing Node Versions Without Breaking Your Shell](https://mdsaqib.is-a.dev/blogs/managing-node-versions-without-breaking-shell/) <sub>· Dec 4, 2026</sub>
 - [Docker Layer Caching That Actually Works](https://mdsaqib.is-a.dev/blogs/docker-layer-caching-works/) <sub>· Nov 30, 2026</sub>
 - [iOS Privacy Manifests and Required-Reason API Declarations](https://mdsaqib.is-a.dev/blogs/ios-privacy-manifests-required-reason-api/) <sub>· Nov 23, 2026</sub>
 - [Attributing LLM Cost per Feature in a Production Product](https://mdsaqib.is-a.dev/blogs/attributing-llm-cost-per-feature/) <sub>· Nov 19, 2026</sub>
-- [Shipping Source Maps to Production Without Exposing Your Source](https://mdsaqib.is-a.dev/blogs/shipping-source-maps-production-expose-source/) <sub>· Nov 12, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://mdsaqib.is-a.dev/blogs/">All posts →</a></p>
